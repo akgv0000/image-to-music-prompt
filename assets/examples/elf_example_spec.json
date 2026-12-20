@@ -1,0 +1,271 @@
+{
+  "metrics": {
+    "size": [
+      756,
+      1344
+    ],
+    "aspect_ratio": 0.562,
+    "orientation": "portrait",
+    "brightness": 0.621,
+    "contrast": 0.73,
+    "dynamic_range": 0.841,
+    "dark_ratio": 0.173,
+    "light_ratio": 0.45,
+    "mean_saturation": 0.168,
+    "dominant_hue_deg": 9.4,
+    "dominant_hue": "red",
+    "hue_concentration": 0.541,
+    "warmth": 0.532,
+    "edge_density": 0.417,
+    "sharpness": 0.714,
+    "diagonal_share": 0.143,
+    "information_entropy": 0.924,
+    "color_entropy": 0.778,
+    "negative_space": 0.579,
+    "symmetry_left_right": 0.21,
+    "symmetry_top_bottom": 0.0,
+    "saliency_centroid": [
+      0.486,
+      0.503
+    ],
+    "center_brightness": 0.352,
+    "horizon_y": 0.558,
+    "grid_energy_3x3": [
+      [
+        0.3832,
+        0.4122,
+        0.3238
+      ],
+      [
+        0.4188,
+        0.5125,
+        0.351
+      ],
+      [
+        0.3439,
+        0.4601,
+        0.3319
+      ]
+    ],
+    "bands": {
+      "top": {
+        "energy": 0.597,
+        "brightness": 0.783,
+        "darkness": 0.107
+      },
+      "middle": {
+        "energy": 0.684,
+        "brightness": 0.562,
+        "darkness": 0.296
+      },
+      "bottom": {
+        "energy": 0.606,
+        "brightness": 0.518,
+        "darkness": 0.232
+      }
+    },
+    "palette": [
+      {
+        "hex": "#F1F2F3",
+        "coverage": 0.323,
+        "hue": "neutral",
+        "saturation": 0.01,
+        "value": 0.95
+      },
+      {
+        "hex": "#82726C",
+        "coverage": 0.179,
+        "hue": "neutral",
+        "saturation": 0.17,
+        "value": 0.51
+      },
+      {
+        "hex": "#2C252D",
+        "coverage": 0.163,
+        "hue": "neutral",
+        "saturation": 0.18,
+        "value": 0.18
+      },
+      {
+        "hex": "#E1CFBD",
+        "coverage": 0.139,
+        "hue": "neutral",
+        "saturation": 0.16,
+        "value": 0.88
+      },
+      {
+        "hex": "#574A4F",
+        "coverage": 0.108,
+        "hue": "neutral",
+        "saturation": 0.15,
+        "value": 0.34
+      },
+      {
+        "hex": "#A79DA2",
+        "coverage": 0.088,
+        "hue": "neutral",
+        "saturation": 0.06,
+        "value": 0.65
+      }
+    ],
+    "accent_hues": [
+      {
+        "hue": "red",
+        "share_of_saturated": 0.439
+      },
+      {
+        "hue": "blue",
+        "share_of_saturated": 0.238
+      },
+      {
+        "hue": "azure",
+        "share_of_saturated": 0.212
+      }
+    ],
+    "scan_period_steps": 16.0,
+    "motif_repeat_lag_steps": 8,
+    "motif_repeat_similarity": 0.865
+  },
+  "music": {
+    "valence": 0.534,
+    "arousal": 0.528,
+    "tension": 0.595,
+    "tonic": "C",
+    "key_confidence": "medium (several hue families compete)",
+    "mode": "dorian",
+    "bpm": 100,
+    "meter": "4/4",
+    "groove": "syncopated",
+    "genre_hint_signal_only": "cinematic instrumental pop",
+    "mood": [
+      "bittersweet",
+      "flowing"
+    ],
+    "instruments": [
+      "high strings or bells",
+      "bright piano",
+      "warm acoustic bass",
+      "airy synth pads"
+    ],
+    "melody_16_steps": [
+      {
+        "step": 1,
+        "note": "F5",
+        "midi": 77,
+        "velocity": 0.81
+      },
+      {
+        "step": 2,
+        "note": "F5",
+        "midi": 77,
+        "velocity": 0.82
+      },
+      {
+        "step": 3,
+        "note": "D#5",
+        "midi": 75,
+        "velocity": 0.82
+      },
+      {
+        "step": 4,
+        "note": "D5",
+        "midi": 74,
+        "velocity": 0.85
+      },
+      {
+        "step": 5,
+        "note": "C5",
+        "midi": 72,
+        "velocity": 0.96
+      },
+      {
+        "step": 6,
+        "note": "A#4",
+        "midi": 70,
+        "velocity": 1.0
+      },
+      {
+        "step": 7,
+        "note": "F4",
+        "midi": 65,
+        "velocity": 1.0
+      },
+      {
+        "step": 8,
+        "note": "F4",
+        "midi": 65,
+        "velocity": 0.99
+      },
+      {
+        "step": 9,
+        "note": "F4",
+        "midi": 65,
+        "velocity": 0.92
+      },
+      {
+        "step": 10,
+        "note": "D#5",
+        "midi": 75,
+        "velocity": 0.94
+      },
+      {
+        "step": 11,
+        "note": "D#5",
+        "midi": 75,
+        "velocity": 0.89
+      },
+      {
+        "step": 12,
+        "note": "A4",
+        "midi": 69,
+        "velocity": 0.82
+      },
+      {
+        "step": 13,
+        "note": "A4",
+        "midi": 69,
+        "velocity": 0.85
+      },
+      {
+        "step": 14,
+        "note": "C5",
+        "midi": 72,
+        "velocity": 0.79
+      },
+      {
+        "step": 15,
+        "note": "D#5",
+        "midi": 75,
+        "velocity": 0.79
+      },
+      {
+        "step": 16,
+        "note": "F5",
+        "midi": 77,
+        "velocity": 0.74
+      }
+    ],
+    "melody_contour": "wave-like, undulating",
+    "rhythm_pattern_32": "....x.x.xxxx.xXxxxXxXxXxxxx..xX.",
+    "rhythm_density": 0.688,
+    "chord_progression_quarters": [
+      "Gmaj7",
+      "D#sus4",
+      "Fsus4",
+      "Gmaj7"
+    ],
+    "structure": "energy by quarter [0.731, 0.981, 0.835, 0.682], peak in quarter 2, map to intro, build, peak and release accordingly",
+    "arrangement_density": "dense",
+    "arrangement": "dense layered arrangement",
+    "reverb": "medium plate reverb",
+    "production": "dry and close"
+  },
+  "prompts": {
+    "suno_style": "cinematic instrumental pop, instrumental, bittersweet, flowing, 100 BPM, 4/4, C dorian, high strings or bells, bright piano, warm acoustic bass, airy synth pads, wave-like, undulating melody, dense layered arrangement, medium plate reverb, dry and close production, no vocals, no lyrics",
+    "descriptive_udio_stable_audio": "An instrumental cinematic instrumental pop piece at 100 BPM in 4/4, key of C dorian, bittersweet, flowing. Lead melody follows a wave-like, undulating contour over the progression Gmaj7 - D#sus4 - Fsus4 - Gmaj7. Instrumentation: high strings or bells, bright piano, warm acoustic bass, airy synth pads. Dense layered arrangement with medium plate reverb and a dry and close mix. Structure follows the image energy curve: energy by quarter [0.731, 0.981, 0.835, 0.682], peak in quarter 2, map to intro, build, peak and release accordingly.",
+    "chinese": "电影感器乐流行风格纯音乐，苦甜交织, 流动，100 BPM，4/4拍，C dorian调式，乐器以高音弦乐与铃声, 明亮钢琴, 温暖原声贝斯, 空灵合成器铺底为主，旋律呈波浪起伏走向，密集分层编曲，中等板式混响，干声贴近的混音质感，无人声无歌词",
+    "melody_notes_for_reference": "F5 F5 D#5 D5 C5 A#4 F4 F4 F4 D#5 D#5 A4 A4 C5 D#5 F5",
+    "negative": "no vocals, no lyrics, no artist imitation, avoid sudden genre changes",
+    "warning": "Text-to-music models rarely reproduce an exact note sequence from text. Treat the notes as a contour reference, or export the MIDI for exact control."
+  }
+}
